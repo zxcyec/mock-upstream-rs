@@ -1,0 +1,14 @@
+[server]
+bind_addr = "127.0.0.1:9050"
+
+[queue]
+capacity = 256
+image_task_delay_ms = 50
+video_task_delay_ms = 100
+
+[auth]
+# 默认密钥仅用于本地 mock，可通过 TOML 或 MOCK_API_KEY 覆盖。
+api_key = "sk-mock-secret"
+
+[logging]
+filter = "info,hyper=warn,tower_http=warn"

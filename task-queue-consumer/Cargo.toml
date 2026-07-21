@@ -1,0 +1,14 @@
+[package]
+name = "task-queue-consumer"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = { workspace = true }
+task-queue-producer = { path = "../task-queue-producer" }
+thiserror = { workspace = true }
+tokio = { workspace = true }
+tracing = { workspace = true }
+
+[dev-dependencies]
+serde_json = { workspace = true }

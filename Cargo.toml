@@ -1,0 +1,28 @@
+[workspace]
+resolver = "3"
+members = ["api", "config", "middleware", "provider", "server", "task-queue-consumer", "task-queue-producer"]
+
+
+[workspace.dependencies]
+tokio = { version = "1", features = ["full"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+anyhow = "1"
+thiserror = "2"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["chrono", "env-filter"] }
+axum = { version = "0.8", features = ["macros", "multipart"] }
+base64 = "0.22"
+chrono = { version = "0.4", features = ["serde"] }
+futures-util = "0.3"
+tower = { version = "0.5", features = ["util"] }
+tower-http = { version = "0.6", features = ["trace", "validate-request", "sensitive-headers"] }
+uuid = { version = "1", features = ["v4", "serde"] }
+figment = { version = "0.10", features = ["env", "toml"] }
+
+api = {path = "api"}
+config = { path = "config" }
+provider = {path = "provider"}
+task-queue-consumer = {path = "task-queue-consumer"}
+task-queue-producer = {path = "task-queue-producer"}
+middleware = {path = "middleware"}
